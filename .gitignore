@@ -1,0 +1,38 @@
+﻿# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.local
+application-local.properties
+application-prod.properties
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# Java / Maven
+target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+startup-error.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+# Local environment overrides
+application.properties
+
+# Build output
+build/
