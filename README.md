@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Multilingual AI Learning Platform for Rural Students
 ## Andhra Pradesh State Board Education
 
@@ -201,3 +202,5 @@ npm run test
 
 ## 📜 License
 This project is open-source educational software created for final-year engineering demonstration.
+=======
+
