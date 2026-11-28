@@ -32,7 +32,9 @@ startup-error.txt
 .DS_Store
 Thumbs.db
 # Local environment overrides
-application.properties
+# (keep default application.properties tracked, ignore only local override files)
+application-local.properties
+application-dev.properties
 
 # Build output
 build/
